@@ -20,6 +20,7 @@
 8. Hong Y
 9. Giao Hoang
 10. Thanh
+
 $pray_9_1 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_9_1')); //thánh
 $pray_9_2 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_9_2'));
 $pray_9_3 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_9_3'));
@@ -37,13 +38,17 @@ $pray_1_3 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.p
    praying_text_0_3 Giêsu Maria Giuse, Con mếm yêu xin cứu rỗi linh hồn xxx.
 #2. Nguoi dang song
 #   2.1 Cau cho minh
-  praying_text_1_1
-  praying_text_1_2
-  praying_text_1_3
+  praying_text_1_1 Xin Chúa chúc lành cho mọi dự định của con hôm nay!
+  praying_text_1_2 Con xin dâng mọi sự trong tay Chúa
+  praying_text_1_3 Xin cảm tạ Chúa vì muôn ơn lành ngài đã ban cho con!
 
   # 2.2 Cau cho nguoi khac
-  praying_text_1_1
-  praying_text_1_2
-  praying_text_1_3
+  praying_text_2_1: Xin chúa ban muôn ơn lành cho xxx
+  praying_text_2_2: Cầu chúc xxx bình an trong Chúa!
+  praying_text_2_3: Một ngày mới bình an xxx
 
 #3. Thanh
+praying_text_3_1: Lạy thánh xxx xin cầu cho chúng con.
+praying_text_3_2  Xin cảm tạ thánh xxx đã thương chuyển cầu cho chúng con
+praying_text_3_3  Con xin tạ ơn ngài, lạy thánh xxx.
+

@@ -20,10 +20,30 @@
 8. Hong Y
 9. Giao Hoang
 10. Thanh
+$pray_9_1 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_9_1')); //thánh
+$pray_9_2 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_9_2'));
+$pray_9_3 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_9_3'));
+$pray_0_1 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.')); //giao dan da mat
+$pray_0_2 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_0_2'));
+$pray_0_3 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_0_3'));
+$pray_1_1 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_1_1')); //giao dan cau nguyen
+$pray_1_2 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_1_2')); 
+$pray_1_3 = str_replace('xxx', $aUserurl['full_name'], Phpfox::getPhrase('user.praying_text_1_3')); 
 
-Loi nguyen
-1. Nguoi da mat
-2. Nguoi dang song
-  2.1 Cau cho minh
-  2.2 Cau cho nguoi khac
-3. Thanh
+### Loi nguyen
+#1. Nguoi da mat
+   praying_text_0_1: Xin Chúa đón nhận linh hồn xxx về hưởng nước thiên nhan của Chúa.
+   praying_text_0_2  Xin chứ cho linh hồn xxx được nghĩ yên muôn đời.
+   praying_text_0_3 Giêsu Maria Giuse, Con mếm yêu xin cứu rỗi linh hồn xxx.
+#2. Nguoi dang song
+#   2.1 Cau cho minh
+  praying_text_1_1
+  praying_text_1_2
+  praying_text_1_3
+
+  # 2.2 Cau cho nguoi khac
+  praying_text_1_1
+  praying_text_1_2
+  praying_text_1_3
+
+#3. Thanh
